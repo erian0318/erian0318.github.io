@@ -137,10 +137,7 @@
       tools: "InDesign, Photoshop, Illustrator",
       role: { pl: "Projekt studencki", en: "University project", ru: "Учебный проект" },
       gallery: [
-        { src: "works/gill-01.webp", cap: { pl: "Okładka", en: "Cover", ru: "Обложка" } },
-        { src: "works/gill-04.webp", cap: { pl: "Wczesne inspiracje", en: "Early inspirations", ru: "Ранние источники" } },
         { src: "works/gill-05.webp", cap: { pl: "Alfabet", en: "Alphabet", ru: "Алфавит" } },
-        { src: "works/gill-11.webp", cap: { pl: "Zastosowania", en: "Applications", ru: "Применения" } },
         { src: "works/gill-15.webp", cap: { pl: "Kolofon i próbki", en: "Colophon and specimens", ru: "Колофон и образцы" } }
       ]
     },
