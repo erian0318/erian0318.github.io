@@ -108,18 +108,7 @@
         { src: "works/mystic-s17.webp", cap: { pl: "Slajd 17", en: "Slide 17", ru: "Слайд 17" } },
         { src: "works/mystic-s18.webp", cap: { pl: "Slajd 18", en: "Slide 18", ru: "Слайд 18" } },
         { src: "works/mystic-s19.webp", cap: { pl: "Slajd 19", en: "Slide 19", ru: "Слайд 19" } },
-        { src: "works/mystic-s20.webp", cap: { pl: "Slajd 20", en: "Slide 20", ru: "Слайд 20" } },
-        { src: "works/mystic-p01.webp", cap: { pl: "Protopersony — wprowadzenie", en: "Proto-personas — intro", ru: "Протоперсоны — введение" } },
-        { src: "works/mystic-p02.webp", cap: { pl: "Protopersona: Karol", en: "Proto-persona: Karol", ru: "Протоперсона: Karol" } },
-        { src: "works/mystic-p03.webp", cap: { pl: "Protopersona: Marta", en: "Proto-persona: Marta", ru: "Протоперсона: Marta" } },
-        { src: "works/mystic-p04.webp", cap: { pl: "Protopersona: Tomasz", en: "Proto-persona: Tomasz", ru: "Протоперсона: Tomasz" } },
-        { src: "works/mystic-p05.webp", cap: { pl: "Protopersona: Ewa", en: "Proto-persona: Ewa", ru: "Протоперсона: Ewa" } },
-        { src: "works/mystic-p06.webp", cap: { pl: "Protopersona: Lars", en: "Proto-persona: Lars", ru: "Протоперсона: Lars" } },
-        { src: "works/mystic-p07.webp", cap: { pl: "Protopersona: Olivia", en: "Proto-persona: Olivia", ru: "Протоперсона: Olivia" } },
-        { src: "works/mystic-p08.webp", cap: { pl: "Protopersona: Piotr", en: "Proto-persona: Piotr", ru: "Протоперсона: Piotr" } },
-        { src: "works/mystic-p09.webp", cap: { pl: "Protopersona: Kasia", en: "Proto-persona: Kasia", ru: "Протоперсона: Kasia" } },
-        { src: "works/mystic-p10.webp", cap: { pl: "Protopersona: Michał", en: "Proto-persona: Michał", ru: "Протоперсона: Michał" } },
-        { src: "works/mystic-p11.webp", cap: { pl: "Protopersona: Daria", en: "Proto-persona: Daria", ru: "Протоперсона: Daria" } }
+        { src: "works/mystic-s20.webp", cap: { pl: "Slajd 20", en: "Slide 20", ru: "Слайд 20" } }, }, }, }, }, }, }, }, }, }, }
       ]
     },
     {
@@ -274,6 +263,59 @@
       gallery: [
         { src: "works/poster-eco.webp", cap: { pl: "Ekologia na wiosnę 2026", en: "Spring ecology 2026", ru: "Экология весной 2026" } },
         { src: "works/poster-butterfly.webp", cap: { pl: "Powrót motyla — edycja redakcyjna", en: "Butterfly return — editorial poster", ru: "Возвращение бабочки — редакционный плакат" } }
+      ]
+    },
+    {
+      slug: "mystic-protopersonas",
+      cat: "figma",
+      year: "2026",
+      ar: "16 / 9",
+      cover: "works/mystic-p01.webp",
+      title: { pl: "Mystic Festival — Protopersony", en: "Mystic Festival — Proto-personas", ru: "Mystic Festival — Протоперсоны" },
+      subtitle: {
+        pl: "Persony użytkowników / badania",
+        en: "User personas / research",
+        ru: "Пользовательские персоны / исследование"
+      },
+      lead: {
+        pl: "Zestaw protoperson dla Mystic Festival: 10 profili uczestników festiwalu, pomagających lepiej projektować komunikację i materiały.",
+        en: "A proto-persona set for Mystic Festival: 10 attendee profiles to guide communication and design decisions.",
+        ru: "Набор протоперсон для Mystic Festival: 10 профилей посетителей фестиваля для лучшего проектирования коммуникации и материалов."
+      },
+      body: {
+        pl: [
+          "Protopersony powstały jako etap przygotowawczy do projektu identyfikacji Mystic Festival. Każda persona opisuje inny typ uczestnika: wiek, motywacje, cele i sposób korzystania z materiałów festiwalu.",
+          "To narzędzie projektowe, które pomaga sprawdzić, czy identyfikacja i komunikacja trafiają do różnych grup odbiorców."
+        ],
+        en: [
+          "These proto-personas were created as a preparatory stage for the Mystic Festival identity project. Each persona describes a different attendee type: age, motivations, goals and how they interact with festival materials.",
+          "It’s a design tool that helps test whether the identity and communication work for different audience groups."
+        ],
+        ru: [
+          "Протоперсоны были сделаны как подготовительный этап проекта айдентики Mystic Festival. Каждая персона описывает свой тип посетителя: возраст, мотивации, цели и то, как человек взаимодействует с материалами фестиваля.",
+          "Это проектный инструмент, который помогает проверить, работает ли айдентика и коммуникация для разных групп аудитории."
+        ]
+      },
+      scope: {
+        pl: ["Research odbiorców", "Protopersony", "Prezentacja w Figmie"],
+        en: ["Audience research", "Proto-personas", "Figma presentation"],
+        ru: ["Исследование аудитории", "Протоперсоны", "Презентация в Figma"]
+      },
+      type: { pl: "UX / research / prezentacja", en: "UX / research / presentation", ru: "UX / исследование / презентация" },
+      tools: "Figma",
+      role: { pl: "Projekt studencki", en: "University project", ru: "Учебный проект" },
+      gallery: [
+        { src: "works/mystic-p01.webp", cap: { pl: "Protopersony — wprowadzenie", en: "Proto-personas — intro", ru: "Протоперсоны — введение" } },
+        { src: "works/mystic-p02.webp", cap: { pl: "Protopersona: Karol", en: "Proto-persona: Karol", ru: "Протоперсона: Karol" } },
+        { src: "works/mystic-p03.webp", cap: { pl: "Protopersona: Marta", en: "Proto-persona: Marta", ru: "Протоперсона: Marta" } },
+        { src: "works/mystic-p04.webp", cap: { pl: "Protopersona: Tomasz", en: "Proto-persona: Tomasz", ru: "Протоперсона: Tomasz" } },
+        { src: "works/mystic-p05.webp", cap: { pl: "Protopersona: Ewa", en: "Proto-persona: Ewa", ru: "Протоперсона: Ewa" } },
+        { src: "works/mystic-p06.webp", cap: { pl: "Protopersona: Lars", en: "Proto-persona: Lars", ru: "Протоперсона: Lars" } },
+        { src: "works/mystic-p07.webp", cap: { pl: "Protopersona: Olivia", en: "Proto-persona: Olivia", ru: "Протоперсона: Olivia" } },
+        { src: "works/mystic-p08.webp", cap: { pl: "Protopersona: Piotr", en: "Proto-persona: Piotr", ru: "Протоперсона: Piotr" } },
+        { src: "works/mystic-p09.webp", cap: { pl: "Protopersona: Kasia", en: "Proto-persona: Kasia", ru: "Протоперсона: Kasia" } },
+        { src: "works/mystic-p10.webp", cap: { pl: "Protopersona: Michał", en: "Proto-persona: Michał", ru: "Протоперсона: Michał" } },
+        { src: "works/mystic-p11.webp", cap: { pl: "Protopersona: Daria", en: "Proto-persona: Daria", ru: "Протоперсона: Daria" } }
       ]
     }
   ];
