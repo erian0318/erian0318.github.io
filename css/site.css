@@ -100,17 +100,17 @@ h3{font-size:clamp(18px,2vw,22px);line-height:1.25}
 .project-meta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin:clamp(30px,5vh,54px) 0 0;padding:22px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .project-meta dt{font:400 9px/1.4 Plex,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--smoke);margin-bottom:7px}
 .project-meta dd{margin:0;font-size:12px;line-height:1.5;color:var(--ash)}
-.cover{margin:clamp(26px,5vh,48px) 0 0;border:1px solid var(--line-soft);background:var(--panel)}
-.cover img{width:100%;height:auto}
+.cover{margin:clamp(26px,5vh,48px) 0 0;border:1px solid var(--line-soft);background:var(--panel);display:flex;justify-content:center}
+.cover img{display:block;width:auto;max-width:100%;max-height:min(82vh,860px);height:auto}
 .project-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,320px);gap:clamp(28px,6vw,80px);padding:clamp(38px,7vh,72px) 0}
 .project-body .lead{font-family:Fell,Georgia,serif;font-size:clamp(19px,2.2vw,25px);line-height:1.5;color:var(--ash);margin:0 0 26px}
 .aside h2{font-size:18px;margin-bottom:16px}
 .aside p,.aside li{font-size:12px;line-height:1.7;color:var(--smoke)}
 .aside ul{padding-left:16px;margin:0}
 .gallery{display:grid;gap:clamp(22px,4vw,44px);padding-bottom:clamp(48px,8vh,90px)}
-.shot{border:1px solid var(--line-soft);background:var(--panel)}
-.shot img{width:100%;height:auto}
-.shot figcaption{padding:12px 14px;font:400 9.5px/1.5 Plex,monospace;letter-spacing:.1em;color:var(--smoke);border-top:1px solid var(--line-soft)}
+.shot{border:1px solid var(--line-soft);background:var(--panel);display:flex;flex-direction:column;align-items:center}
+.shot img{display:block;width:auto;max-width:100%;max-height:min(85vh,920px);height:auto}
+.shot figcaption{padding:12px 14px;font:400 9.5px/1.5 Plex,monospace;letter-spacing:.1em;color:var(--smoke);border-top:1px solid var(--line-soft);width:100%;align-self:stretch}
 .shot--light{background:#d8d4ca;border-color:#bdb8ac}
 .shot--light figcaption{color:#4d4a44;border-color:#bdb8ac}
 .next{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;padding:clamp(28px,5vh,50px) 0 clamp(60px,9vh,100px);border-top:1px solid var(--line);text-decoration:none}

@@ -55,7 +55,7 @@
       cat: "figma",
       year: "2026",
       ar: "16 / 9",
-      cover: "works/mystic-04.webp",
+      cover: "works/mystic-s01.webp",
       title: { pl: "Mystic Festival", en: "Mystic Festival", ru: "Mystic Festival" },
       subtitle: {
         pl: "Identyfikacja wizualna",
@@ -63,9 +63,9 @@
         ru: "Визуальная айдентика"
       },
       lead: {
-        pl: "Identyfikacja fikcyjnego festiwalu metalu w Gdańsku: znak, typografia, paleta i system nośników.",
-        en: "Identity for a fictional metal festival in Gdańsk: mark, typography, palette and a media system.",
-        ru: "Айдентика вымышленного метал-фестиваля в Гданьске: знак, типографика, палитра и система носителей."
+        pl: "Identyfikacja wizualna dla Mystic Festival w Gdańsku — corocznego festiwalu metalowego w Polsce: znak, typografia, paleta i system nośników.",
+        en: "Visual identity concept for Mystic Festival in Gdańsk — an annual metal festival in Poland: mark, typography, palette and a media system.",
+        ru: "Визуальная айдентика для Mystic Festival в Гданьске — ежегодного метал-фестиваля в Польше: знак, типографика, палитра и система носителей."
       },
       body: {
         pl: [
@@ -90,11 +90,25 @@
       tools: "Illustrator, InDesign, Figma",
       role: { pl: "Projekt studencki", en: "University project", ru: "Учебный проект" },
       gallery: [
-        { src: "works/mystic-01.webp", cap: { pl: "Mapa skojarzeń", en: "Mind map", ru: "Карта ассоциаций" } },
-        { src: "works/mystic-02.webp", cap: { pl: "Trzy tropy: żuraw, koza, pianino", en: "Three leads: crane, goat, piano", ru: "Три следа: журавль, коза, пианино" } },
-        { src: "works/mystic-03.webp", cap: { pl: "Warianty logo", en: "Logo variations", ru: "Варианты логотипа" } },
-        { src: "works/mystic-05.webp", cap: { pl: "Paleta kolorów", en: "Colour palette", ru: "Палитра цветов" } },
-        { src: "works/mystic-06.webp", cap: { pl: "Kontrast i zastosowania", en: "Contrast and applications", ru: "Контраст и применения" } }
+        { src: "works/mystic-s02.webp", cap: { pl: "Slajd 2", en: "Slide 2", ru: "Слайд 2" } },
+        { src: "works/mystic-s03.webp", cap: { pl: "Slajd 3", en: "Slide 3", ru: "Слайд 3" } },
+        { src: "works/mystic-s04.webp", cap: { pl: "Slajd 4", en: "Slide 4", ru: "Слайд 4" } },
+        { src: "works/mystic-s05.webp", cap: { pl: "Slajd 5", en: "Slide 5", ru: "Слайд 5" } },
+        { src: "works/mystic-s06.webp", cap: { pl: "Slajd 6", en: "Slide 6", ru: "Слайд 6" } },
+        { src: "works/mystic-s07.webp", cap: { pl: "Slajd 7", en: "Slide 7", ru: "Слайд 7" } },
+        { src: "works/mystic-s08.webp", cap: { pl: "Slajd 8", en: "Slide 8", ru: "Слайд 8" } },
+        { src: "works/mystic-s09.webp", cap: { pl: "Slajd 9", en: "Slide 9", ru: "Слайд 9" } },
+        { src: "works/mystic-s10.webp", cap: { pl: "Slajd 10", en: "Slide 10", ru: "Слайд 10" } },
+        { src: "works/mystic-s11.webp", cap: { pl: "Slajd 11", en: "Slide 11", ru: "Слайд 11" } },
+        { src: "works/mystic-s12.webp", cap: { pl: "Slajd 12", en: "Slide 12", ru: "Слайд 12" } },
+        { src: "works/mystic-s13.webp", cap: { pl: "Slajd 13", en: "Slide 13", ru: "Слайд 13" } },
+        { src: "works/mystic-s14.webp", cap: { pl: "Slajd 14", en: "Slide 14", ru: "Слайд 14" } },
+        { src: "works/mystic-s15.webp", cap: { pl: "Slajd 15", en: "Slide 15", ru: "Слайд 15" } },
+        { src: "works/mystic-s16.webp", cap: { pl: "Slajd 16", en: "Slide 16", ru: "Слайд 16" } },
+        { src: "works/mystic-s17.webp", cap: { pl: "Slajd 17", en: "Slide 17", ru: "Слайд 17" } },
+        { src: "works/mystic-s18.webp", cap: { pl: "Slajd 18", en: "Slide 18", ru: "Слайд 18" } },
+        { src: "works/mystic-s19.webp", cap: { pl: "Slajd 19", en: "Slide 19", ru: "Слайд 19" } },
+        { src: "works/mystic-s20.webp", cap: { pl: "Slajd 20", en: "Slide 20", ru: "Слайд 20" } }
       ]
     },
     {
@@ -102,7 +116,7 @@
       cat: "indesign",
       year: "2026",
       ar: "3 / 2",
-      cover: "works/gill-02.webp",
+      cover: "works/gill-p01.webp",
       title: { pl: "Gill Sans", en: "Gill Sans", ru: "Gill Sans" },
       subtitle: {
         pl: "Specimen book",
@@ -137,8 +151,35 @@
       tools: "InDesign, Photoshop, Illustrator",
       role: { pl: "Projekt studencki", en: "University project", ru: "Учебный проект" },
       gallery: [
-        { src: "works/gill-05.webp", cap: { pl: "Alfabet", en: "Alphabet", ru: "Алфавит" } },
-        { src: "works/gill-15.webp", cap: { pl: "Kolofon i próbki", en: "Colophon and specimens", ru: "Колофон и образцы" } }
+        { src: "works/gill-p02.webp", cap: { pl: "Strona 2", en: "Page 2", ru: "Страница 2" } },
+        { src: "works/gill-p03.webp", cap: { pl: "Strona 3", en: "Page 3", ru: "Страница 3" } },
+        { src: "works/gill-p04.webp", cap: { pl: "Strona 4", en: "Page 4", ru: "Страница 4" } },
+        { src: "works/gill-p05.webp", cap: { pl: "Strona 5", en: "Page 5", ru: "Страница 5" } },
+        { src: "works/gill-p06.webp", cap: { pl: "Strona 6", en: "Page 6", ru: "Страница 6" } },
+        { src: "works/gill-p07.webp", cap: { pl: "Strona 7", en: "Page 7", ru: "Страница 7" } },
+        { src: "works/gill-p08.webp", cap: { pl: "Strona 8", en: "Page 8", ru: "Страница 8" } },
+        { src: "works/gill-p09.webp", cap: { pl: "Strona 9", en: "Page 9", ru: "Страница 9" } },
+        { src: "works/gill-p10.webp", cap: { pl: "Strona 10", en: "Page 10", ru: "Страница 10" } },
+        { src: "works/gill-p11.webp", cap: { pl: "Strona 11", en: "Page 11", ru: "Страница 11" } },
+        { src: "works/gill-p12.webp", cap: { pl: "Strona 12", en: "Page 12", ru: "Страница 12" } },
+        { src: "works/gill-p13.webp", cap: { pl: "Strona 13", en: "Page 13", ru: "Страница 13" } },
+        { src: "works/gill-p14.webp", cap: { pl: "Strona 14", en: "Page 14", ru: "Страница 14" } },
+        { src: "works/gill-p15.webp", cap: { pl: "Strona 15", en: "Page 15", ru: "Страница 15" } },
+        { src: "works/gill-p16.webp", cap: { pl: "Strona 16", en: "Page 16", ru: "Страница 16" } },
+        { src: "works/gill-p17.webp", cap: { pl: "Strona 17", en: "Page 17", ru: "Страница 17" } },
+        { src: "works/gill-p18.webp", cap: { pl: "Strona 18", en: "Page 18", ru: "Страница 18" } },
+        { src: "works/gill-p19.webp", cap: { pl: "Strona 19", en: "Page 19", ru: "Страница 19" } },
+        { src: "works/gill-p20.webp", cap: { pl: "Strona 20", en: "Page 20", ru: "Страница 20" } },
+        { src: "works/gill-p21.webp", cap: { pl: "Strona 21", en: "Page 21", ru: "Страница 21" } },
+        { src: "works/gill-p22.webp", cap: { pl: "Strona 22", en: "Page 22", ru: "Страница 22" } },
+        { src: "works/gill-p23.webp", cap: { pl: "Strona 23", en: "Page 23", ru: "Страница 23" } },
+        { src: "works/gill-p24.webp", cap: { pl: "Strona 24", en: "Page 24", ru: "Страница 24" } },
+        { src: "works/gill-p25.webp", cap: { pl: "Strona 25", en: "Page 25", ru: "Страница 25" } },
+        { src: "works/gill-p26.webp", cap: { pl: "Strona 26", en: "Page 26", ru: "Страница 26" } },
+        { src: "works/gill-p27.webp", cap: { pl: "Strona 27", en: "Page 27", ru: "Страница 27" } },
+        { src: "works/gill-p28.webp", cap: { pl: "Strona 28", en: "Page 28", ru: "Страница 28" } },
+        { src: "works/gill-p29.webp", cap: { pl: "Strona 29", en: "Page 29", ru: "Страница 29" } },
+        { src: "works/gill-p30.webp", cap: { pl: "Strona 30", en: "Page 30", ru: "Страница 30" } }
       ]
     },
     {
@@ -146,7 +187,7 @@
       cat: "fusion",
       year: "2026",
       ar: "16 / 9",
-      cover: "works/3d-wine.webp",
+      cover: "works/3d-organizer.webp",
       title: {
         pl: "3D — seria produktów",
         en: "3D — product series",
@@ -185,7 +226,6 @@
       tools: "Autodesk Fusion 360",
       role: { pl: "Projekt studencki", en: "University project", ru: "Учебный проект" },
       gallery: [
-        { src: "works/3d-organizer.webp", cap: { pl: "Modular organizer", en: "Modular organiser", ru: "Модульный органайзер" } },
         { src: "works/3d-plates.webp", cap: { pl: "Arctic plate set", en: "Arctic plate set", ru: "Набор тарелок Arctic" } },
         { src: "works/3d-port.webp", cap: { pl: "Port key holder", en: "Port key holder", ru: "Держатель для ключей" } },
         { src: "works/3d-stand.webp", cap: { pl: "Stojak", en: "Stand", ru: "Стойка" } }
