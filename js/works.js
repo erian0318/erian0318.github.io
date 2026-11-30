@@ -108,7 +108,7 @@
         { src: "works/mystic-s17.webp", cap: { pl: "Slajd 17", en: "Slide 17", ru: "Слайд 17" } },
         { src: "works/mystic-s18.webp", cap: { pl: "Slajd 18", en: "Slide 18", ru: "Слайд 18" } },
         { src: "works/mystic-s19.webp", cap: { pl: "Slajd 19", en: "Slide 19", ru: "Слайд 19" } },
-        { src: "works/mystic-s20.webp", cap: { pl: "Slajd 20", en: "Slide 20", ru: "Слайд 20" } }, }, }, }, }, }, }, }, }, }, }
+        { src: "works/mystic-s20.webp", cap: { pl: "Slajd 20", en: "Slide 20", ru: "Слайд 20" } }
       ]
     },
     {
