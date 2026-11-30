@@ -241,7 +241,7 @@
         { src: "works/poster-eco.webp", cap: { pl: "Ekologia na wiosnę 2026", en: "Spring ecology 2026", ru: "Экология весной 2026" } },
         { src: "works/poster-butterfly.webp", cap: { pl: "Powrót motyla — edycja redakcyjna", en: "Butterfly return — editorial poster", ru: "Возвращение бабочки — редакционный плакат" } }
       ]
-
+    }
   ];
 
   const CATS = ["all", "photoshop", "illustrator", "indesign", "figma", "fusion"];
