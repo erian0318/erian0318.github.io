@@ -4,7 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Erian — graphic designer</title>
-<meta name="description" content="Portfolio of a graphic designer.">
+<meta name="description" content="Portfolio grafika: identyfikacja, druk, opakowania, 3D i plakaty. Oleksandr Chechverinov, Warszawa.">
+<meta name="theme-color" content="#0E0F10">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Erian — grafik / graphic designer">
+<meta property="og:description" content="Portfolio grafika: identyfikacja, druk, opakowania, 3D i plakaty.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://erian0318.github.io/">
+<meta property="og:image" content="https://erian0318.github.io/assets/og.jpg">
+<link rel="stylesheet" href="css/site.css">
 <style>
 @font-face{font-family:"Plex";src:url(fonts/ibm-plex-mono-latin-400-normal.woff2) format("woff2");font-display:swap}
 @font-face{font-family:"Fell";src:url(fonts/im-fell-english-latin-400-normal.woff2) format("woff2");font-display:swap}
@@ -47,7 +55,8 @@ html,body{height:100%;background:var(--bg);color:var(--ash);overflow:hidden;font
 @media (prefers-reduced-motion:reduce){.grain,.vignette{animation:none}.cig,.label{transition-duration:.01s}}
 </style>
 </head>
-<body>
+<body data-page="index">
+<div id="nav"></div>
 <div class="scene">
   <div class="table"></div>
   <img class="butt" src="assets/butt-1.webp" alt="" style="left:5%;bottom:9%;transform:rotate(-8deg)">
@@ -62,35 +71,39 @@ html,body{height:100%;background:var(--bg);color:var(--ash);overflow:hidden;font
     <div class="label" id="label" aria-hidden="true"></div>
   </main>
 </div>
-<div class="title">Erian<small>graphic designer</small></div>
 <div class="hint" id="hint"></div>
 <div class="vignette"></div><div class="grain"></div>
+<script src="js/i18n.js"></script>
+<script src="js/site.js"></script>
 <script>
+const t = window.SITE.t;
 // One entry per cigarette. x = position in the pack (0-1024), r = tilt (deg),
 // t = how deep it sits (% of pack height), lift = how far it slides out on hover.
 const PROGRAMS=[
- {label:"Photoshop",  img:"assets/cig-ps.webp", href:"works.html?p=photoshop",   x:236,r:-3,  t:31.2,lift:-26},
- {label:"Illustrator",img:"assets/cig-ai.webp", href:"works.html?p=illustrator", x:330,r:2.5, t:29.8,lift:-22},
- {label:"InDesign",   img:"assets/cig-id.webp", href:"works.html?p=indesign",    x:426,r:-1.5,t:32,  lift:-27},
- {label:"Figma",      img:"assets/cig-fg.webp", href:"works.html?p=figma",       x:612,r:3.5, t:30.2,lift:-24.7},
- {label:"Fusion",     img:"assets/cig-fu.webp", href:"works.html?p=fusion",      x:706,r:-4.5,t:31.5,lift:-26.4}
+ {labelKey:"index.photoshop",   img:"assets/cig-ps.webp", href:"works.html?c=photoshop",   x:236,r:-3,  t:31.2,lift:-26},
+ {labelKey:"index.illustrator", img:"assets/cig-ai.webp", href:"works.html?c=illustrator", x:330,r:2.5, t:29.8,lift:-22},
+ {labelKey:"index.indesign",    img:"assets/cig-id.webp", href:"works.html?c=indesign",    x:426,r:-1.5,t:32,  lift:-27},
+ {labelKey:"index.figma",       img:"assets/cig-fg.webp", href:"works.html?c=figma",       x:612,r:3.5, t:30.2,lift:-24.7},
+ {labelKey:"index.fusion",      img:"assets/cig-fu.webp", href:"works.html?c=fusion",      x:706,r:-4.5,t:31.5,lift:-26.4}
 ];
 const STUB={img:"assets/cig-stub.webp",x:520,r:9,t:34.5};
 const W=9;
 const cigs=document.getElementById("cigs"),hits=document.getElementById("hits"),label=document.getElementById("label");
+const hintEl=document.getElementById("hint");
 const touch=matchMedia("(hover: none)").matches;
-document.getElementById("hint").textContent=touch?"tap a cigarette to pull it out · tap again to light up":"take your time";
+function hintText(){return touch?t("index.hintTouch"):t("index.hint")}
+hintEl.textContent=hintText();
 const st=document.createElement("div");st.className="cig stub";
 st.style.cssText=`--l:${STUB.x/10.24}%;--r:${STUB.r}deg;--t:${STUB.t}%`;
 st.innerHTML=`<img src="${STUB.img}" alt="" draggable="false">`;cigs.appendChild(st);
-const items=[];let active=-1,timer,lastType="mouse";
+const items=[],anchors=[];let active=-1,timer,lastType="mouse";
 PROGRAMS.forEach((p,i)=>{
   const l=(p.x/10.24).toFixed(2)+"%";
   const c=document.createElement("div");c.className="cig";
   c.style.cssText=`--l:${l};--r:${p.r}deg;--t:${p.t}%;--lift:${p.lift}%`;
   c.innerHTML=`<img src="${p.img}" alt="" draggable="false">`;cigs.appendChild(c);items.push(c);
   const a=document.createElement("a");a.className="hit";a.href=p.href;a.style.left=l;a.style.width=W+"%";
-  a.setAttribute("aria-label",p.label);hits.appendChild(a);
+  a.setAttribute("aria-label",t(p.labelKey));hits.appendChild(a);anchors.push(a);
   a.addEventListener("pointerdown",e=>lastType=e.pointerType);
   a.addEventListener("pointerenter",e=>{if(e.pointerType==="mouse"){clearTimeout(timer);timer=setTimeout(()=>show(i),90)}});
   a.addEventListener("pointerleave",e=>{if(e.pointerType==="mouse"){clearTimeout(timer);hide(i)}});
@@ -98,9 +111,14 @@ PROGRAMS.forEach((p,i)=>{
   a.addEventListener("click",e=>{if(lastType==="touch"&&active!==i){e.preventDefault();show(i)}});
 });
 function show(i){if(active>-1&&active!==i)items[active].classList.remove("on");
-  active=i;items[i].classList.add("on");label.textContent=PROGRAMS[i].label;label.classList.add("show")}
+  active=i;items[i].classList.add("on");label.textContent=t(PROGRAMS[i].labelKey);label.classList.add("show")}
 function hide(i){items[i].classList.remove("on");if(active===i){active=-1;label.classList.remove("show")}}
 document.addEventListener("pointerdown",e=>{if(e.pointerType==="touch"&&!e.target.closest(".hit")&&active>-1)hide(active)});
+document.addEventListener("langchange",()=>{
+  hintEl.textContent=hintText();
+  PROGRAMS.forEach((p,i)=>anchors[i].setAttribute("aria-label",t(p.labelKey)));
+  if(active>-1)label.textContent=t(PROGRAMS[active].labelKey);
+});
 </script>
 </body>
 </html>

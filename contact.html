@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kontakt — Oleksandr Chechverinov</title>
+<meta name="description" content="Napisz brief: dyzainbych@gmail.com, +48 883 498 370.">
+<meta name="theme-color" content="#0E0F10">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Kontakt — Oleksandr Chechverinov">
+<meta property="og:description" content="Grafik z Warszawy: branding, druk, social media, 3D.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://erian0318.github.io/contact.html">
+<meta property="og:image" content="https://erian0318.github.io/assets/og.jpg">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body class="inner" data-page="contact">
+<div id="nav"></div>
+
+<main class="wrap">
+  <header class="page-head">
+    <div class="kicker" data-i18n="contact.kicker">Kontakt</div>
+    <h1 data-i18n="contact.title">Napisz brief</h1>
+    <p class="lead" data-i18n="contact.lead">Opowiedz w dwóch–trzech zdaniach, co potrzebujesz: co to za projekt, dla kogo i na kiedy. Odpiszę w ciągu 1–2 dni roboczych.</p>
+  </header>
+
+  <section class="contact-grid">
+    <div>
+      <div class="kicker" data-i18n="contact.email">E-mail</div>
+      <a class="big-mail" href="mailto:dyzainbych@gmail.com">dyzainbych@gmail.com</a>
+
+      <ul class="contact-list">
+        <li><b data-i18n="contact.phone">Telefon</b><span><a href="tel:+48883498370" style="text-decoration:none">+48 883 498 370</a></span></li>
+        <li><b data-i18n="contact.city">Lokalizacja</b><span data-i18n="contact.cityV">Warszawa · zdalnie w całej Polsce</span></li>
+        <li><b data-i18n="contact.avail">Dostępność</b><span data-i18n="contact.availV">Freelance, projekty krótkie i dłuższe</span></li>
+      </ul>
+
+      <p style="margin:26px 0 0;font-size:11.5px;line-height:1.7;color:var(--smoke)" data-i18n="contact.call">Wolisz porozmawiać? Zadzwoń w godz. 10–18.</p>
+    </div>
+
+    <form class="form" id="brief" action="mailto:dyzainbych@gmail.com" method="post" enctype="text/plain">
+      <div class="field">
+        <label for="f-name" data-i18n="contact.form.name">Imię</label>
+        <input id="f-name" name="name" type="text" autocomplete="name" required>
+      </div>
+      <div class="field">
+        <label for="f-email" data-i18n="contact.form.email">E-mail</label>
+        <input id="f-email" name="email" type="email" autocomplete="email" required>
+      </div>
+      <div class="field">
+        <label for="f-type" data-i18n="contact.form.type">Czego potrzebujesz?</label>
+        <select id="f-type" name="type">
+          <option value="">—</option>
+          <option value="Logo / identyfikacja" data-i18n="contact.opt.logo">Logo / identyfikacja</option>
+          <option value="Social media" data-i18n="contact.opt.social">Social media</option>
+          <option value="Druk / plakat" data-i18n="contact.opt.print">Druk / plakat</option>
+          <option value="Opakowanie" data-i18n="contact.opt.pack">Opakowanie</option>
+          <option value="Retusz / foto" data-i18n="contact.opt.photo">Retusz / foto</option>
+          <option value="3D" data-i18n="contact.opt.3d">3D</option>
+          <option value="Prezentacja / skład" data-i18n="contact.opt.layout">Prezentacja / skład</option>
+          <option value="Inne" data-i18n="contact.opt.other">Inne</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="f-msg" data-i18n="contact.form.msg">Wiadomość</label>
+        <textarea id="f-msg" name="message" data-i18n-placeholder="contact.form.placeholder" placeholder="Np. logo dla kawiarni, plakat na koncert, retusz 10 zdjęć..." required></textarea>
+      </div>
+      <button class="btn btn--ember" type="submit" data-i18n="contact.form.send">Wyślij wiadomość</button>
+      <p class="form-note" data-i18n="contact.form.note">Formularz otworzy Twój program pocztowy z gotową treścią. Możesz też napisać bezpośrednio na adres obok.</p>
+    </form>
+  </section>
+</main>
+
+<div id="foot"></div>
+
+<script src="js/i18n.js"></script>
+<script src="js/site.js"></script>
+<script>
+(function(){
+  var form = document.getElementById('brief');
+  if (!form) return;
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var f = new FormData(form);
+    var name = (f.get('name') || '').toString().trim();
+    var email = (f.get('email') || '').toString().trim();
+    var type = (f.get('type') || '').toString().trim();
+    var msg = (f.get('message') || '').toString().trim();
+    var subject = 'Brief' + (type ? ': ' + type : '') + (name ? ' — ' + name : '');
+    var body = (msg ? msg : '') + '\n\n—\n' + name + (email ? '\n' + email : '');
+    location.href = 'mailto:dyzainbych@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  });
+})();
+</script>
+</body>
+</html>
