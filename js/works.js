@@ -108,7 +108,18 @@
         { src: "works/mystic-s17.webp", cap: { pl: "Slajd 17", en: "Slide 17", ru: "Слайд 17" } },
         { src: "works/mystic-s18.webp", cap: { pl: "Slajd 18", en: "Slide 18", ru: "Слайд 18" } },
         { src: "works/mystic-s19.webp", cap: { pl: "Slajd 19", en: "Slide 19", ru: "Слайд 19" } },
-        { src: "works/mystic-s20.webp", cap: { pl: "Slajd 20", en: "Slide 20", ru: "Слайд 20" } }
+        { src: "works/mystic-s20.webp", cap: { pl: "Slajd 20", en: "Slide 20", ru: "Слайд 20" } },
+        { src: "works/mystic-p01.webp", cap: { pl: "Protopersony — wprowadzenie", en: "Proto-personas — intro", ru: "Протоперсоны — введение" } },
+        { src: "works/mystic-p02.webp", cap: { pl: "Protopersona: Karol", en: "Proto-persona: Karol", ru: "Протоперсона: Karol" } },
+        { src: "works/mystic-p03.webp", cap: { pl: "Protopersona: Marta", en: "Proto-persona: Marta", ru: "Протоперсона: Marta" } },
+        { src: "works/mystic-p04.webp", cap: { pl: "Protopersona: Tomasz", en: "Proto-persona: Tomasz", ru: "Протоперсона: Tomasz" } },
+        { src: "works/mystic-p05.webp", cap: { pl: "Protopersona: Ewa", en: "Proto-persona: Ewa", ru: "Протоперсона: Ewa" } },
+        { src: "works/mystic-p06.webp", cap: { pl: "Protopersona: Lars", en: "Proto-persona: Lars", ru: "Протоперсона: Lars" } },
+        { src: "works/mystic-p07.webp", cap: { pl: "Protopersona: Olivia", en: "Proto-persona: Olivia", ru: "Протоперсона: Olivia" } },
+        { src: "works/mystic-p08.webp", cap: { pl: "Protopersona: Piotr", en: "Proto-persona: Piotr", ru: "Протоперсона: Piotr" } },
+        { src: "works/mystic-p09.webp", cap: { pl: "Protopersona: Kasia", en: "Proto-persona: Kasia", ru: "Протоперсона: Kasia" } },
+        { src: "works/mystic-p10.webp", cap: { pl: "Protopersona: Michał", en: "Proto-persona: Michał", ru: "Протоперсона: Michał" } },
+        { src: "works/mystic-p11.webp", cap: { pl: "Protopersona: Daria", en: "Proto-persona: Daria", ru: "Протоперсона: Daria" } }
       ]
     },
     {
